@@ -1,0 +1,17 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - httproute.yaml
+  - gateway.yaml
+  - gatewayclass.yaml
+  - namespace.yaml
+  - deployment.yaml
+  - service.yaml
+  - hpa.yaml
+  - servicemonitor.yaml
+
+images:
+  - name: ai381-lab5-api
+    newName: ghcr.io/ahmadkh4led/ai381-lab3
+    newTag: "6f76742"

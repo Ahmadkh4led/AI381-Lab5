@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: churn-api
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Ahmadkh4led/AI381-Lab3.git
+    targetRevision: lab5-kubernetes
+    path: deploy
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: ai381-lab5
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
