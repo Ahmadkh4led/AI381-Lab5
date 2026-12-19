@@ -106,7 +106,7 @@ jobs:
 
       - name: Update Kubernetes image tag
         run: |
-          sed -i "s/newTag: .*/newTag: ${GITHUB_SHA::7}/" deploy/kustomization.yaml
+          sed -i "s/newTag: .*/newTag: \"${GITHUB_SHA::7}\"/" deploy/kustomization.yaml
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -14,4 +14,4 @@ resources:
 images:
   - name: ai381-lab5-api
     newName: ghcr.io/ahmadkh4led/ai381-lab3
-    newTag: 2799684
+    newTag: "2799684"
